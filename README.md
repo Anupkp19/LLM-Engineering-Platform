@@ -76,11 +76,6 @@ Code imports flow: `infrastructure` → `model` → `application` → `domain`
 
 ### 1. Clone the Repository
 
-```bash
-git clone https://github.com/PacktPublishing/LLM-Engineers-Handbook.git
-cd LLM-Engineers-Handbook 
-```
-
 ### 2. Set Up Python Environment
 
 The project requires Python 3.11.
