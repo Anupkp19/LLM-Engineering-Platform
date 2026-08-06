@@ -76,7 +76,7 @@ Provides automated metrics for response quality, latency, and retrieval effectiv
 |--------|--------------|
 | Backend | Python, FastAPI |
 | AI | LangChain, OpenAI APIs |
-| Vector Store | ChromaDB / FAISS |
+| Vector Store | Qdrant / FAISS |
 | Database | PostgreSQL |
 | Containerization | Docker |
 | Testing | Pytest |
